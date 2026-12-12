@@ -1,0 +1,9 @@
+2026-12-12 20:39:07,227 - ERROR - Folder not found: data
+2026-12-12 20:42:57,193 - INFO - Ingesting olist_customers_dataset.csv into database
+2026-12-12 20:42:58,072 - INFO - Successfully ingested olist_customers_dataset.csv
+2026-12-12 20:42:58,383 - INFO - Ingesting olist_orders_dataset.csv into database
+2026-12-12 20:42:59,215 - INFO - Successfully ingested olist_orders_dataset.csv
+2026-12-12 20:42:59,421 - INFO - Ingesting olist_order_items_dataset.csv into database
+2026-12-12 20:43:00,287 - INFO - Successfully ingested olist_order_items_dataset.csv
+2026-12-12 20:43:00,291 - INFO - --------------Ingestion Complete--------------
+2026-12-12 20:43:00,291 - INFO - Total Time Taken: 0.06 minutes
